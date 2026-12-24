@@ -9,3 +9,8 @@ ytd-radio-renderer,
 yt-lockup-view-model:has(a[href*="start_radio=1"]) {
     display: none !important;
 }
+
+/* content.js が間引いた視聴済みの動画 */
+[data-no-mix-hidden] {
+    display: none !important;
+}

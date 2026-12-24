@@ -1,8 +1,8 @@
 {
 	"manifest_version": 3,
 	"name": "No Mix List for YouTube",
-	"version": "1.0",
-	"description": "YouTubeのホームや関連動画からミックスリストを非表示にします。",
+	"version": "1.1",
+	"description": "YouTubeのホームや関連動画からミックスリストを非表示にし、視聴済みの動画の表示を減らします。",
 	"content_scripts": [
 		{
 		"matches": ["https://www.youtube.com/*"],
